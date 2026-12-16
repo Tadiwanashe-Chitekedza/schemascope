@@ -1,0 +1,14 @@
+# Auto-generated sample database created by schemascope.py on first run
+school.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
