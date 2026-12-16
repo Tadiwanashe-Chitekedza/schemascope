@@ -80,10 +80,6 @@ On first run, SchemaScope also creates a small `school.db` sample database next 
 - [ ] Command-line argument for the database path
 - [ ] Additional schema audit checks (for example, tables without primary keys or duplicate-looking tables)
 
-## Credits
-
-Created by **Tadiwanashe Chitekedza** and **[PARTNER NAME]** as the final project for PROG 1700 (Logic and Programming) at Nova Scotia Community College (NSCC).
-
 ## License
 
 Released under the [MIT License](LICENSE).
